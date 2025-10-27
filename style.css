@@ -1,0 +1,35 @@
+button {
+    background-color: #6200ea;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #3700b3;
+}
+
+.payment-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#refundChat {
+    margin-top: 20px;
+    display: none;
+}
+
+#refundMessage {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    padding: 10px;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Mod Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Free Fire Mod Menu – Aim Lock, ESP and Anti-Ban etc.</h1>
+    </header>
+
+    <button onclick="window.open('https://karanbannaa108.github.io/GODS-TEAM-PANEL-GTP/', '_blank')">GODS TEAM PANELBUTTON TYPE</button>
+
+    <div class="payment-section">
+        <p>Payment: 70 Rupees</p>
+        <a href='https://postimages.org/' target='_blank'>
+            <img src='https://i.postimg.cc/6pDYfZ4n/Whats-App-Image-2025-10-24-at-23-38-50-66059fae.jpg' alt='Payment QR Code'>
+        </a>
+    </div>
+
+    <button onclick="window.location.href='https://wa.me/917878622242'">Screenshot Share</button>
+    <button onclick="window.location.href='https://karanbannaa108.github.io/GODS-TEAM-PANEL-GTP/'">Login</button>
+
+    <button onclick="openRefundChat()">Refund Request</button>
+
+    <div id="refundChat" style="display:none;">
+        <textarea id="refundMessage" placeholder="Write your refund request..."></textarea>
+        <button onclick="sendRefundMessage()">Send</button>
+    </div>
+
+    <script>
+        function openRefundChat() {
+            document.getElementById('refundChat').style.display = 'block';
+        }
+
+        function sendRefundMessage() {
+            var message = document.getElementById('refundMessage').value;
+            alert('Message sent: ' + message);
+            document.getElementById('refundMessage').value = '';
+        }
+    </script>
+</body>
+</html>
